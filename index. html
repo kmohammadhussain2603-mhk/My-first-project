@@ -1,0 +1,193 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME ZONE - Gaming Hub</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #10101c;
+            color: white;
+        }
+
+        header {
+            background: #19192b;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            color: #00e5ff;
+            font-size: 35px;
+            margin: 0 0 15px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 12px;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #00e5ff;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 75px 20px;
+            background: linear-gradient(135deg, #25204d, #10101c);
+        }
+
+        .hero h2 {
+            font-size: 38px;
+            color: #00e5ff;
+        }
+
+        .hero p {
+            color: #cccccc;
+            font-size: 17px;
+        }
+
+        .games {
+            padding: 40px 20px;
+            text-align: center;
+        }
+
+        .games h2 {
+            color: #00e5ff;
+            margin-bottom: 30px;
+        }
+
+        .game-container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+
+        .game-card {
+            background: #202033;
+            padding: 25px;
+            border-radius: 15px;
+            width: 240px;
+            transition: 0.3s;
+        }
+
+        .game-card:hover {
+            transform: translateY(-6px);
+            background: #292944;
+        }
+
+        .game-card h3 {
+            color: #00e5ff;
+        }
+
+        .game-card button {
+            background: #00c8e0;
+            color: #10101c;
+            border: none;
+            padding: 12px 20px;
+            border-radius: 7px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+
+        .game-card button:hover {
+            background: white;
+        }
+
+        #about {
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: #19192b;
+            color: #aaa;
+        }
+
+        @media (max-width: 600px) {
+            .hero h2 {
+                font-size: 28px;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>🎮 GAME ZONE</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#games">Games</a>
+            <a href="#about">About</a>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <h2>WELCOME TO GAME ZONE</h2>
+        <p>Your ultimate gaming destination!</p>
+        <p>Discover games, explore new worlds and have fun.</p>
+    </section>
+
+    <section class="games" id="games">
+        <h2>🔥 POPULAR GAMES</h2>
+
+        <div class="game-container">
+
+            <div class="game-card">
+                <h3>⚽ Football</h3>
+                <p>Explore the world of football gaming.</p>
+                <button onclick="alert('Football selected!')">
+                    Explore
+                </button>
+            </div>
+
+            <div class="game-card">
+                <h3>🏎️ Racing</h3>
+                <p>Discover exciting racing games.</p>
+                <button onclick="alert('Racing selected!')">
+                    Explore
+                </button>
+            </div>
+
+            <div class="game-card">
+                <h3>🎯 Adventure</h3>
+                <p>Explore exciting adventure games.</p>
+                <button onclick="alert('Adventure selected!')">
+                    Explore
+                </button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="about">
+        <h2>ABOUT GAME ZONE</h2>
+        <p>GAME ZONE is a website made for gaming lovers.</p>
+    </section>
+
+    <footer>
+        <p>© 2026 GAME ZONE | All Rights Reserved</p>
+    </footer>
+
+</body>
+</html>
+
